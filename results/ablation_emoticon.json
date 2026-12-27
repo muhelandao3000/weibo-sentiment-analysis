@@ -1,0 +1,74 @@
+{
+  "删除表情_svm": {
+    "accuracy": 0.677,
+    "precision_macro": 0.677,
+    "recall_macro": 0.677,
+    "f1_macro": 0.677,
+    "per_class": {
+      "负面": {
+        "precision": 0.6791,
+        "recall": 0.671,
+        "f1-score": 0.6751
+      },
+      "正面": {
+        "precision": 0.6749,
+        "recall": 0.683,
+        "f1-score": 0.6789
+      }
+    }
+  },
+  "删除表情_naive_bayes": {
+    "accuracy": 0.719,
+    "precision_macro": 0.7194,
+    "recall_macro": 0.719,
+    "f1_macro": 0.7189,
+    "per_class": {
+      "负面": {
+        "precision": 0.7106,
+        "recall": 0.739,
+        "f1-score": 0.7245
+      },
+      "正面": {
+        "precision": 0.7281,
+        "recall": 0.699,
+        "f1-score": 0.7133
+      }
+    }
+  },
+  "保留表情_svm": {
+    "accuracy": 0.976,
+    "precision_macro": 0.976,
+    "recall_macro": 0.976,
+    "f1_macro": 0.976,
+    "per_class": {
+      "负面": {
+        "precision": 0.9798,
+        "recall": 0.972,
+        "f1-score": 0.9759
+      },
+      "正面": {
+        "precision": 0.9722,
+        "recall": 0.98,
+        "f1-score": 0.9761
+      }
+    }
+  },
+  "保留表情_naive_bayes": {
+    "accuracy": 0.8685,
+    "precision_macro": 0.8689,
+    "recall_macro": 0.8685,
+    "f1_macro": 0.8685,
+    "per_class": {
+      "负面": {
+        "precision": 0.8567,
+        "recall": 0.885,
+        "f1-score": 0.8706
+      },
+      "正面": {
+        "precision": 0.8811,
+        "recall": 0.852,
+        "f1-score": 0.8663
+      }
+    }
+  }
+}

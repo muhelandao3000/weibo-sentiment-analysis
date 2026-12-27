@@ -1,0 +1,37 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.2648,
+    "val_accuracy": 0.9485,
+    "val_f1_macro": 0.9485,
+    "time_sec": 2.8
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.1201,
+    "val_accuracy": 0.953,
+    "val_f1_macro": 0.953,
+    "time_sec": 2.6
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.0898,
+    "val_accuracy": 0.96,
+    "val_f1_macro": 0.96,
+    "time_sec": 2.5
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.0751,
+    "val_accuracy": 0.9605,
+    "val_f1_macro": 0.9605,
+    "time_sec": 2.5
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.0577,
+    "val_accuracy": 0.957,
+    "val_f1_macro": 0.957,
+    "time_sec": 2.6
+  }
+]

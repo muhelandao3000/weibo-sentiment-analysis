@@ -1,0 +1,199 @@
+{
+  "test_size": 2000,
+  "emoji_group_counts": {
+    "仅正向表情": 815,
+    "仅负向表情": 701,
+    "正负表情混合": 399,
+    "无表情token": 79,
+    "无极性表情": 6
+  },
+  "length_bucket_counts": {
+    "≤10": 739,
+    "11-20": 596,
+    "21-30": 292,
+    "31-40": 197,
+    ">40": 176
+  },
+  "models": {
+    "朴素贝叶斯": {
+      "errors": 230,
+      "accuracy": 0.885,
+      "error_by_emoji_group": {
+        "仅正向表情": {
+          "n": 815,
+          "errors": 84,
+          "error_rate": 0.1031
+        },
+        "仅负向表情": {
+          "n": 701,
+          "errors": 34,
+          "error_rate": 0.0485
+        },
+        "正负表情混合": {
+          "n": 399,
+          "errors": 109,
+          "error_rate": 0.2732
+        },
+        "无表情token": {
+          "n": 79,
+          "errors": 2,
+          "error_rate": 0.0253
+        },
+        "无极性表情": {
+          "n": 6,
+          "errors": 1,
+          "error_rate": 0.1667
+        }
+      },
+      "error_by_length": {
+        "≤10": {
+          "n": 739,
+          "errors": 44,
+          "error_rate": 0.0595
+        },
+        "11-20": {
+          "n": 596,
+          "errors": 55,
+          "error_rate": 0.0923
+        },
+        "21-30": {
+          "n": 292,
+          "errors": 54,
+          "error_rate": 0.1849
+        },
+        "31-40": {
+          "n": 197,
+          "errors": 42,
+          "error_rate": 0.2132
+        },
+        ">40": {
+          "n": 176,
+          "errors": 35,
+          "error_rate": 0.1989
+        }
+      }
+    },
+    "线性SVM": {
+      "errors": 55,
+      "accuracy": 0.9725,
+      "error_by_emoji_group": {
+        "仅正向表情": {
+          "n": 815,
+          "errors": 2,
+          "error_rate": 0.0025
+        },
+        "仅负向表情": {
+          "n": 701,
+          "errors": 0,
+          "error_rate": 0.0
+        },
+        "正负表情混合": {
+          "n": 399,
+          "errors": 53,
+          "error_rate": 0.1328
+        },
+        "无表情token": {
+          "n": 79,
+          "errors": 0,
+          "error_rate": 0.0
+        },
+        "无极性表情": {
+          "n": 6,
+          "errors": 0,
+          "error_rate": 0.0
+        }
+      },
+      "error_by_length": {
+        "≤10": {
+          "n": 739,
+          "errors": 5,
+          "error_rate": 0.0068
+        },
+        "11-20": {
+          "n": 596,
+          "errors": 14,
+          "error_rate": 0.0235
+        },
+        "21-30": {
+          "n": 292,
+          "errors": 19,
+          "error_rate": 0.0651
+        },
+        "31-40": {
+          "n": 197,
+          "errors": 12,
+          "error_rate": 0.0609
+        },
+        ">40": {
+          "n": 176,
+          "errors": 5,
+          "error_rate": 0.0284
+        }
+      }
+    },
+    "TextCNN": {
+      "errors": 70,
+      "accuracy": 0.965,
+      "error_by_emoji_group": {
+        "仅正向表情": {
+          "n": 815,
+          "errors": 14,
+          "error_rate": 0.0172
+        },
+        "仅负向表情": {
+          "n": 701,
+          "errors": 9,
+          "error_rate": 0.0128
+        },
+        "正负表情混合": {
+          "n": 399,
+          "errors": 46,
+          "error_rate": 0.1153
+        },
+        "无表情token": {
+          "n": 79,
+          "errors": 1,
+          "error_rate": 0.0127
+        },
+        "无极性表情": {
+          "n": 6,
+          "errors": 0,
+          "error_rate": 0.0
+        }
+      },
+      "error_by_length": {
+        "≤10": {
+          "n": 739,
+          "errors": 4,
+          "error_rate": 0.0054
+        },
+        "11-20": {
+          "n": 596,
+          "errors": 10,
+          "error_rate": 0.0168
+        },
+        "21-30": {
+          "n": 292,
+          "errors": 10,
+          "error_rate": 0.0342
+        },
+        "31-40": {
+          "n": 197,
+          "errors": 14,
+          "error_rate": 0.0711
+        },
+        ">40": {
+          "n": 176,
+          "errors": 32,
+          "error_rate": 0.1818
+        }
+      }
+    }
+  },
+  "textcnn_confidence": {
+    "mean_correct": 0.9809,
+    "mean_wrong": 0.7762,
+    "wrong_above_0.9": 22,
+    "wrong_below_0.6": 17
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "total_reviews": 119988,
+  "positive_total": 59993,
+  "negative_total": 59995,
+  "reviews_with_any_emoticon": 119988,
+  "any_emoticon_rate": 1.0,
+  "unique_emoticons": 928,
+  "emoticons_per_review_mean": 2.29,
+  "emoticons_per_review_max": 65,
+  "top30_emoticons": [
+    {
+      "emoticon": "[泪]",
+      "count": 44484,
+      "samples": 27722,
+      "positive_rate": 0.0314
+    },
+    {
+      "emoticon": "[哈哈]",
+      "count": 40503,
+      "samples": 26297,
+      "positive_rate": 0.8906
+    },
+    {
+      "emoticon": "[嘻嘻]",
+      "count": 22370,
+      "samples": 17767,
+      "positive_rate": 0.9026
+    },
+    {
+      "emoticon": "[抓狂]",
+      "count": 17258,
+      "samples": 11143,
+      "positive_rate": 0.0401
+    },
+    {
+      "emoticon": "[鼓掌]",
+      "count": 15918,
+      "samples": 10853,
+      "positive_rate": 0.9359
+    },
+    {
+      "emoticon": "[爱你]",
+      "count": 12685,
+      "samples": 9038,
+      "positive_rate": 0.9057
+    },
+    {
+      "emoticon": "[怒]",
+      "count": 12009,
+      "samples": 7495,
+      "positive_rate": 0.0184
+    },
+    {
+      "emoticon": "[衰]",
+      "count": 10465,
+      "samples": 8426,
+      "positive_rate": 0.026
+    },
+    {
+      "emoticon": "[晕]",
+      "count": 9440,
+      "samples": 7203,
+      "positive_rate": 0.0421
+    },
+    {
+      "emoticon": "[偷笑]",
+      "count": 8371,
+      "samples": 6334,
+      "positive_rate": 0.6246
+    },
+    {
+      "emoticon": "[太开心]",
+      "count": 4181,
+      "samples": 3359,
+      "positive_rate": 0.919
+    },
+    {
+      "emoticon": "[可爱]",
+      "count": 4124,
+      "samples": 3649,
+      "positive_rate": 0.9298
+    },
+    {
+      "emoticon": "[心]",
+      "count": 3314,
+      "samples": 2465,
+      "positive_rate": 0.6511
+    },
+    {
+      "emoticon": "[汗]",
+      "count": 3153,
+      "samples": 2455,
+      "positive_rate": 0.2297
+    },
+    {
+      "emoticon": "[蜡烛]",
+      "count": 2935,
+      "samples": 909,
+      "positive_rate": 0.0396
+    },
+    {
+      "emoticon": "[赞]",
+      "count": 2555,
+      "samples": 2018,
+      "positive_rate": 0.773
+    },
+    {
+      "emoticon": "[馋嘴]",
+      "count": 2518,
+      "samples": 1827,
+      "positive_rate": 0.6256
+    },
+    {
+      "emoticon": "[good]",
+      "count": 2465,
+      "samples": 1935,
+      "positive_rate": 0.753
+    },
+    {
+      "emoticon": "[给力]",
+      "count": 2435,
+      "samples": 1924,
+      "positive_rate": 0.815
+    },
+    {
+      "emoticon": "[威武]",
+      "count": 2357,
+      "samples": 1828,
+      "positive_rate": 0.7533
+    },
+    {
+      "emoticon": "[围观]",
+      "count": 2188,
+      "samples": 1631,
+      "positive_rate": 0.6941
+    },
+    {
+      "emoticon": "[吃惊]",
+      "count": 2114,
+      "samples": 1689,
+      "positive_rate": 0.241
+    },
+    {
+      "emoticon": "[花心]",
+      "count": 2037,
+      "samples": 1495,
+      "positive_rate": 0.6502
+    },
+    {
+      "emoticon": "[亲亲]",
+      "count": 2001,
+      "samples": 1579,
+      "positive_rate": 0.9012
+    },
+    {
+      "emoticon": "[悲伤]",
+      "count": 1881,
+      "samples": 1518,
+      "positive_rate": 0.0323
+    },
+    {
+      "emoticon": "[失望]",
+      "count": 1828,
+      "samples": 1609,
+      "positive_rate": 0.0261
+    },
+    {
+      "emoticon": "[酷]",
+      "count": 1774,
+      "samples": 1521,
+      "positive_rate": 0.6049
+    },
+    {
+      "emoticon": "[怒骂]",
+      "count": 1448,
+      "samples": 1059,
+      "positive_rate": 0.0274
+    },
+    {
+      "emoticon": "[抱抱]",
+      "count": 1384,
+      "samples": 1200,
+      "positive_rate": 0.9367
+    },
+    {
+      "emoticon": "[挖鼻屎]",
+      "count": 1370,
+      "samples": 1157,
+      "positive_rate": 0.3561
+    }
+  ],
+  "key_emoticons": {
+    "哈哈": {
+      "samples": 26636,
+      "positive": 23603,
+      "negative": 3033,
+      "positive_rate": 0.8861,
+      "negative_rate": 0.1139
+    },
+    "泪": {
+      "samples": 27790,
+      "positive": 897,
+      "negative": 26893,
+      "positive_rate": 0.0323,
+      "negative_rate": 0.9677
+    },
+    "怒": {
+      "samples": 8394,
+      "positive": 167,
+      "negative": 8227,
+      "positive_rate": 0.0199,
+      "negative_rate": 0.9801
+    },
+    "抓狂": {
+      "samples": 11145,
+      "positive": 448,
+      "negative": 10697,
+      "positive_rate": 0.0402,
+      "negative_rate": 0.9598
+    },
+    "嘻嘻": {
+      "samples": 17768,
+      "positive": 16038,
+      "negative": 1730,
+      "positive_rate": 0.9026,
+      "negative_rate": 0.0974
+    },
+    "鼓掌": {
+      "samples": 10894,
+      "positive": 10197,
+      "negative": 697,
+      "positive_rate": 0.936,
+      "negative_rate": 0.064
+    },
+    "衰": {
+      "samples": 8426,
+      "positive": 219,
+      "negative": 8207,
+      "positive_rate": 0.026,
+      "negative_rate": 0.974
+    },
+    "晕": {
+      "samples": 7207,
+      "positive": 304,
+      "negative": 6903,
+      "positive_rate": 0.0422,
+      "negative_rate": 0.9578
+    },
+    "蜡烛": {
+      "samples": 909,
+      "positive": 36,
+      "negative": 873,
+      "positive_rate": 0.0396,
+      "negative_rate": 0.9604
+    }
+  },
+  "negative_group_leidonu_kuang": {
+    "samples": 45098,
+    "positive_rate": 0.0318,
+    "negative_rate": 0.9682
+  },
+  "majority_vote_rule": {
+    "emoticon_lexicon_size": 93,
+    "coverage": 0.9386,
+    "covered_samples": 112623,
+    "accuracy_on_covered": 0.9612,
+    "errors_on_covered": 4369,
+    "note": "使用全量标签统计表情多数极性，仅用于诊断标签与表情的相关程度，不是合法预测模型"
+  },
+  "emoticon_only_svm": {
+    "candidate_emoji_tokens": 170,
+    "tfidf_features": 126,
+    "train_nonempty_rate": 0.9621,
+    "test_nonempty_rate": 0.9605,
+    "accuracy": 0.98,
+    "f1_macro": 0.98,
+    "note": "仅使用由方括号表情转换得到的词 token，不使用正文其他词；同一 8:1:1 划分与随机种子 42"
+  }
+}

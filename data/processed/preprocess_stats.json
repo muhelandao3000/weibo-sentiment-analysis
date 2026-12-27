@@ -1,0 +1,47 @@
+{
+  "raw_total": 119985,
+  "sample_total": 20000,
+  "sample_label_dist": {
+    "1": 10000,
+    "0": 10000
+  },
+  "split": {
+    "train": 16000,
+    "val": 2000,
+    "test": 2000
+  },
+  "split_label_dist": {
+    "train": {
+      "1": 8000,
+      "0": 8000
+    },
+    "val": {
+      "1": 1000,
+      "0": 1000
+    },
+    "test": {
+      "0": 1000,
+      "1": 1000
+    }
+  },
+  "vocab_size": 18814,
+  "min_freq": 2,
+  "max_len": 40,
+  "token_len": {
+    "train": {
+      "mean": 18.25,
+      "max": 71
+    },
+    "val": {
+      "mean": 18.77,
+      "max": 69
+    },
+    "test": {
+      "mean": 18.13,
+      "max": 64
+    }
+  },
+  "test_unk_rate": 0.144,
+  "random_seed": 42,
+  "stopwords_count": 409
+}

@@ -1,0 +1,9 @@
+{
+  "candidate_emoji_tokens": 170,
+  "tfidf_features": 126,
+  "train_nonempty_rate": 0.9621,
+  "test_nonempty_rate": 0.9605,
+  "accuracy": 0.98,
+  "f1_macro": 0.98,
+  "note": "仅使用由方括号表情转换得到的词 token，不使用正文其他词；同一 8:1:1 划分与随机种子 42"
+}

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# 中间产物与日志（结果文件保留在 results/ 中用于复现展示）
+*.log
+results/*_run.log
+*.tmp
+
+# 系统文件
+Thumbs.db
+.DS_Store

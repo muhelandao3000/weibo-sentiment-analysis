@@ -1,0 +1,328 @@
+{
+  "method": "smoothed log-odds ratio on training set",
+  "min_total": 40,
+  "positive_top": [
+    {
+      "word": "鼓掌",
+      "pos_count": 1958,
+      "neg_count": 163,
+      "total": 2121,
+      "pos_rate": 0.9231,
+      "log_odds": 2.4803
+    },
+    {
+      "word": "亲亲",
+      "pos_count": 242,
+      "neg_count": 26,
+      "total": 268,
+      "pos_rate": 0.903,
+      "log_odds": 2.1972
+    },
+    {
+      "word": "嘻嘻",
+      "pos_count": 2685,
+      "neg_count": 323,
+      "total": 3008,
+      "pos_rate": 0.8926,
+      "log_odds": 2.1151
+    },
+    {
+      "word": "抱抱",
+      "pos_count": 215,
+      "neg_count": 27,
+      "total": 242,
+      "pos_rate": 0.8884,
+      "log_odds": 2.0431
+    },
+    {
+      "word": "可爱",
+      "pos_count": 670,
+      "neg_count": 87,
+      "total": 757,
+      "pos_rate": 0.8851,
+      "log_odds": 2.0314
+    },
+    {
+      "word": "哈哈",
+      "pos_count": 5050,
+      "neg_count": 794,
+      "total": 5844,
+      "pos_rate": 0.8641,
+      "log_odds": 1.849
+    },
+    {
+      "word": "开心",
+      "pos_count": 709,
+      "neg_count": 113,
+      "total": 822,
+      "pos_rate": 0.8625,
+      "log_odds": 1.8291
+    },
+    {
+      "word": "欢迎",
+      "pos_count": 202,
+      "neg_count": 32,
+      "total": 234,
+      "pos_rate": 0.8632,
+      "log_odds": 1.8167
+    },
+    {
+      "word": "恭喜",
+      "pos_count": 146,
+      "neg_count": 27,
+      "total": 173,
+      "pos_rate": 0.8439,
+      "log_odds": 1.6582
+    },
+    {
+      "word": "祝贺",
+      "pos_count": 35,
+      "neg_count": 6,
+      "total": 41,
+      "pos_rate": 0.8537,
+      "log_odds": 1.6376
+    },
+    {
+      "word": "入住",
+      "pos_count": 35,
+      "neg_count": 6,
+      "total": 41,
+      "pos_rate": 0.8537,
+      "log_odds": 1.6376
+    },
+    {
+      "word": "爱",
+      "pos_count": 1830,
+      "neg_count": 365,
+      "total": 2195,
+      "pos_rate": 0.8337,
+      "log_odds": 1.61
+    },
+    {
+      "word": "活动",
+      "pos_count": 201,
+      "neg_count": 41,
+      "total": 242,
+      "pos_rate": 0.8306,
+      "log_odds": 1.5706
+    },
+    {
+      "word": "愉快",
+      "pos_count": 36,
+      "neg_count": 7,
+      "total": 43,
+      "pos_rate": 0.8372,
+      "log_odds": 1.5315
+    },
+    {
+      "word": "摄影",
+      "pos_count": 38,
+      "neg_count": 8,
+      "total": 46,
+      "pos_rate": 0.8261,
+      "log_odds": 1.4663
+    },
+    {
+      "word": "生日快乐",
+      "pos_count": 72,
+      "neg_count": 16,
+      "total": 88,
+      "pos_rate": 0.8182,
+      "log_odds": 1.4572
+    },
+    {
+      "word": "定制",
+      "pos_count": 33,
+      "neg_count": 7,
+      "total": 40,
+      "pos_rate": 0.825,
+      "log_odds": 1.4469
+    },
+    {
+      "word": "参与",
+      "pos_count": 45,
+      "neg_count": 10,
+      "total": 55,
+      "pos_rate": 0.8182,
+      "log_odds": 1.4307
+    },
+    {
+      "word": "赞",
+      "pos_count": 346,
+      "neg_count": 83,
+      "total": 429,
+      "pos_rate": 0.8065,
+      "log_odds": 1.4185
+    },
+    {
+      "word": "礼物",
+      "pos_count": 114,
+      "neg_count": 27,
+      "total": 141,
+      "pos_rate": 0.8085,
+      "log_odds": 1.4127
+    }
+  ],
+  "negative_top": [
+    {
+      "word": "怒骂",
+      "pos_count": 2,
+      "neg_count": 206,
+      "total": 208,
+      "pos_rate": 0.0096,
+      "log_odds": -4.2341
+    },
+    {
+      "word": "蜡烛",
+      "pos_count": 6,
+      "neg_count": 421,
+      "total": 427,
+      "pos_rate": 0.0141,
+      "log_odds": -4.0991
+    },
+    {
+      "word": "怒",
+      "pos_count": 26,
+      "neg_count": 1551,
+      "total": 1577,
+      "pos_rate": 0.0165,
+      "log_odds": -4.0515
+    },
+    {
+      "word": "衰",
+      "pos_count": 32,
+      "neg_count": 1461,
+      "total": 1493,
+      "pos_rate": 0.0214,
+      "log_odds": -3.7911
+    },
+    {
+      "word": "泪",
+      "pos_count": 142,
+      "neg_count": 5848,
+      "total": 5990,
+      "pos_rate": 0.0237,
+      "log_odds": -3.7112
+    },
+    {
+      "word": "抓狂",
+      "pos_count": 73,
+      "neg_count": 2198,
+      "total": 2271,
+      "pos_rate": 0.0321,
+      "log_odds": -3.3917
+    },
+    {
+      "word": "伤心",
+      "pos_count": 7,
+      "neg_count": 186,
+      "total": 193,
+      "pos_rate": 0.0363,
+      "log_odds": -3.1517
+    },
+    {
+      "word": "晕",
+      "pos_count": 63,
+      "neg_count": 1289,
+      "total": 1352,
+      "pos_rate": 0.0466,
+      "log_odds": -3.0035
+    },
+    {
+      "word": "悲伤",
+      "pos_count": 10,
+      "neg_count": 219,
+      "total": 229,
+      "pos_rate": 0.0437,
+      "log_odds": -2.9957
+    },
+    {
+      "word": "失望",
+      "pos_count": 16,
+      "neg_count": 271,
+      "total": 287,
+      "pos_rate": 0.0557,
+      "log_odds": -2.7726
+    },
+    {
+      "word": "悲",
+      "pos_count": 2,
+      "neg_count": 41,
+      "total": 43,
+      "pos_rate": 0.0465,
+      "log_odds": -2.6391
+    },
+    {
+      "word": "伤不起",
+      "pos_count": 2,
+      "neg_count": 39,
+      "total": 41,
+      "pos_rate": 0.0488,
+      "log_odds": -2.5903
+    },
+    {
+      "word": "怎么办",
+      "pos_count": 3,
+      "neg_count": 40,
+      "total": 43,
+      "pos_rate": 0.0698,
+      "log_odds": -2.3273
+    },
+    {
+      "word": "感冒",
+      "pos_count": 4,
+      "neg_count": 49,
+      "total": 53,
+      "pos_rate": 0.0755,
+      "log_odds": -2.3026
+    },
+    {
+      "word": "催",
+      "pos_count": 4,
+      "neg_count": 44,
+      "total": 48,
+      "pos_rate": 0.0833,
+      "log_odds": -2.1972
+    },
+    {
+      "word": "哭",
+      "pos_count": 15,
+      "neg_count": 128,
+      "total": 143,
+      "pos_rate": 0.1049,
+      "log_odds": -2.0872
+    },
+    {
+      "word": "恐怖",
+      "pos_count": 5,
+      "neg_count": 43,
+      "total": 48,
+      "pos_rate": 0.1042,
+      "log_odds": -1.9924
+    },
+    {
+      "word": "生病",
+      "pos_count": 15,
+      "neg_count": 113,
+      "total": 128,
+      "pos_rate": 0.1172,
+      "log_odds": -1.9636
+    },
+    {
+      "word": "鄙视",
+      "pos_count": 13,
+      "neg_count": 95,
+      "total": 108,
+      "pos_rate": 0.1204,
+      "log_odds": -1.9253
+    },
+    {
+      "word": "眼泪",
+      "pos_count": 5,
+      "neg_count": 39,
+      "total": 44,
+      "pos_rate": 0.1136,
+      "log_odds": -1.8971
+    }
+  ]
+}

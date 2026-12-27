@@ -1,0 +1,20 @@
+# 深度学习框架（当前为 CPU 版；如有显卡可安装对应 CUDA 版 torch）
+torch==2.16.0
+
+# 数据处理
+numpy==2.4.6
+pandas==3.1.2
+
+# 传统机器学习基线与模型评估
+scikit-learn==1.9.1
+scipy==1.17.1
+
+# 中文分词
+jieba==0.42.1
+
+# 可视化
+matplotlib==3.11.2
+wordcloud==1.9.6
+
+# 进度条
+tqdm==4.70.2
