@@ -1,6 +1,6 @@
 # 社交媒体文本观点挖掘与情感倾向分析（微博）
 
-> 人工智能（深度学习）课程综合大作业 · 小组成员：陈亮君、何怿思
+> 人工智能（深度学习）课程综合大作业 · 小组成员：组长，组员（ME），共两人
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)]()
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.16.0-EE4C2C?logo=pytorch&logoColor=white)]()
@@ -225,8 +225,8 @@ weibo-sentiment-analysis/
 
 | 成员 | 分工 |
 |---|---|
-| 陈亮君 | 数据预处理（清洗 / 分词 / 词表 / 划分）、需求分析与总体设计、报告整合、仓库上传 |
-| 何怿思（队长） | 基线模型、TextCNN 实现与训练、三模型对比、训练曲线 / 混淆矩阵 / 预测样例图 |
+| 组员| 数据预处理（清洗 / 分词 / 词表 / 划分）、需求分析与总体设计、报告整合、仓库上传 |
+| 组长 | 基线模型、TextCNN 实现与训练、三模型对比、训练曲线 / 混淆矩阵 / 预测样例图 |
 
 ---
 
@@ -235,3 +235,11 @@ weibo-sentiment-analysis/
 - 数据集：SophonPlus/ChineseNlpCorpus，`weibo_senti_100k`，<https://github.com/SophonPlus/ChineseNlpCorpus>
 - 模型参考：Kim Y. Convolutional Neural Networks for Sentence Classification. EMNLP 2014.
 - 本仓库代码为课程作业原创实现，参考公开论文思路，未直接搬运任何开源项目代码。
+
+
+
+
+写在最后
+
+如果老师看到这里，我们小组想问候您一句早上好（或者是下午好、晚上好？）
+这是我们两人小组边学边做完成的大作业，里面很多东西都是边查边试才跑通的。这个选题是我挑的，因为最初我觉得这个方向很有意思，我自己有时也会看微博那些充满情绪的评论。虽然后来我发现GitHub 上已有不少类似项目，数据也比我们的更新，但亲手下载数据、写 py 文件、看着训练结果一点点出来，感觉仍然很棒。这也是我第一次在 GitHub 上公开自己的代码，粗糙之处望老师海涵，感谢您这一学期的课 :)
